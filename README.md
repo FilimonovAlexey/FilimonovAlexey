@@ -42,7 +42,7 @@
 ###
 
 <p align="center">
- <img width="600" src="assets/github-snake.svg" alt="snake"/>
+ <img width="600" src="https://raw.githubusercontent.com/platane/snk/github-readme/snake.svg" alt="snake"/>
 </p>
 
 ###
